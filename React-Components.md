@@ -1,4 +1,4 @@
-Common patterns for creating new components
+# Common patterns for creating new components
 
 ```js
 // `Button/index.js`
