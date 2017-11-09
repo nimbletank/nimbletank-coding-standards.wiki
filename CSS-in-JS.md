@@ -50,6 +50,8 @@ export const FormGroup = styled('div')`
   margin-top: ${ds.spacing(2)};
   margin-bottom: ${ds.spacing(2)};
   display: ${props.horizontal ? 'flex' : 'block'};
+
+<FormGroup></FormGroup>
 ```
 [Codesandbox](https://codesandbox.io/s/91kjlxnm0p) example
 
@@ -70,6 +72,8 @@ const buttonCSS = css`
 export const Button = styled('button')`${buttonCSS};`
 
 export const LinkButton = Button.withComponent('a')
-```
 
+<Button></Button>
+<LinkButton></LinkButton>
+```
 See more of this example in [this Codesandbox](https://codesandbox.io/s/vz443k475)
