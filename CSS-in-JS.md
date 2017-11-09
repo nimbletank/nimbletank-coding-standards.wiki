@@ -55,6 +55,10 @@ export const FormGroup = styled('div')`
 
 ### Extending styles
 ```js
+import styled, {
+  css,
+} from 'react-emotion'
+
 const buttonCSS = css`
   cursor: pointer;
   border: none;
