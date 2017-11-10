@@ -1,6 +1,13 @@
 # Common patterns for creating new components
 
 ## Directory structure for each component
+```
+- Button
+ |- index.js
+ |- Button.js
+ |- Button.spec.js
+```
+
 ```js
 // `Button/index.js`
 export { default } from './Button';
