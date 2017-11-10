@@ -1,5 +1,16 @@
 # Stack
-[Emotion](http://emotion.sh/) with [styled-system](https://github.com/jxnblk/styled-system), [design-system-utils](https://github.com/mrmartineau/design-system-utils/)
+* [Emotion](http://emotion.sh/) - CSS-in-JS library
+* [design-system-utils](https://github.com/mrmartineau/design-system-utils/)
+* [polished](https://polished.js.org/) - A lightweight toolset for writing styles in JavaScript
+
+# Emotion
+
+## Installation
+```sh
+yarn add emotion react-emotion
+```
+
+Emotion uses the [Stylis](https://stylis.js.org/), the CSS preprocessor internally. Stylis supports many Sass-like features as well as autoprefixing.
 
 ## Emotion snippets
 Emotion docs: https://github.com/emotion-js/emotion#documentation
