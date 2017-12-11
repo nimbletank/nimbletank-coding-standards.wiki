@@ -60,7 +60,8 @@ const ButtonCSS = (props) => css`
 export const FormGroup = styled('div')`
   margin-top: ${ds.spacing(2)};
   margin-bottom: ${ds.spacing(2)};
-  display: ${props.horizontal ? 'flex' : 'block'};
+  display: ${props => props.horizontal ? `flex` : 'block'};
+`
 
 <FormGroup></FormGroup>
 ```
