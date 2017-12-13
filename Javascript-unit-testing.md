@@ -62,3 +62,18 @@ test('Title for the test case', () => {
     expect(result).toEqual(expectedValue);
 });
 ```
+
+## Configuration
+
+http://facebook.github.io/jest/docs/en/configuration.html
+
+### jest.config.js config
+We will be using jest.config.js config instead of package.json config
+
+```js
+module.exports = {
+    verbose: true,
+    coveragePathIgnorePatterns: ["./lib/"]
+};
+```
+More config options [here](http://facebook.github.io/jest/docs/en/configuration.html#options)
