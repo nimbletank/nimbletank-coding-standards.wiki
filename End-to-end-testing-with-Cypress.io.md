@@ -1,19 +1,19 @@
 ## Getting Started
 
 Once the appropriate project is pulled from bitbucket all you need to do is go to the command line and input:
-```
+```sh
 cd /your/project/path npm run test
 ```
 After a moment the Cypress Test Runner should launch.
 
 If the project has not got Cyrpess as an npm dependency then the following command will make it so:
-```
+```sh
 cd /your/project/path
 npm install cypress --save-dev
 ```
 
 ## Writing tests
-* Step 1 is to visit a page using cy.visit:
+* Step 1 is to visit a page using `cy.visit`:
 ```js
 describe('My First Test', function() {
   it('Visits the Kitchen Sink', function() {
@@ -21,7 +21,7 @@ describe('My First Test', function() {
   })
 })
 ```
-* Step 2 is to find an element, either using cy.get or cy.contains:
+* Step 2 is to find an element, either using `cy.get` or `cy.contains`:
 ```js
 describe('My First Test', function() {
   it('finds the content "type"', function() {
@@ -33,9 +33,9 @@ describe('My First Test', function() {
   })
 })
 ```
-cy.get will find elements using their class name or id
+`cy.get` will find elements using their `class` name or `id`
 
-cy.contains will find elements based on what is visible on the page
+`cy.contains` will find elements based on what is visible on the page
 
 .click() will click the element found, but this will fail if there is more than one element that is found; .first(), .next(), .last() and .prev() allow for more refined element querying in this situation
 
