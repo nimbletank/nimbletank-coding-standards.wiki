@@ -2,7 +2,7 @@
 
 Once the appropriate project is pulled from bitbucket all you need to do is go to the command line and input:
 ```
-cd /your/project/path npm run test
+cd /your/project/path npm run cypress open
 ```
 After a moment the Cypress Test Runner should launch.
 
