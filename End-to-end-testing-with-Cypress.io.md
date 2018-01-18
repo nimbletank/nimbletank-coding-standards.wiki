@@ -58,39 +58,39 @@ describe('My First Test', function() {
 ## Code structure
 
 ```js
-describe('first Cypress section',function(){
-    it('first test, normally checking the page title is correct',function(){
-        cy.visit('https://www.website.com')
-	cy.title().should('include', 'website')
-    })
+describe("first Cypress section", function() {
+  it("first test, normally checking the page title is correct", function() {
+    cy.visit("https://www.website.com");
+    cy.title().should("include", "website");
+  });
 
-    context('second Cypress section, first page',function(){
-        beforeEach(function(){
-            cy.visit('https://www.website.com')
-        })
-        it('first test', function(){
-            cy.get('element.name').click()
-            cy.url().should('include','partOfUrl')
-        })
-        it('second test', function(){
-            cy.get('element.name').click()
-            cy.url().should('include','partOfUrl')
-        })
-    })
-    context('third Cypress section, second page',function(){
-        beforeEach(function(){
-            cy.visit('https://www.secondwebsite.com')
-        })
-        it('first test', function(){
-            cy.get('element.name').click()
-            cy.url().should('include','partOfUrl')
-        })
-        it('second test', function(){
-            cy.get('element.name').click()
-            cy.url().should('include','partOfUrl')
-        })
-    })
-})
+  context("second Cypress section, first page", function() {
+    beforeEach(function() {
+      cy.visit("https://www.website.com");
+    });
+    it("first test", function() {
+      cy.get("element.name").click();
+      cy.url().should("include", "partOfUrl");
+    });
+    it("second test", function() {
+      cy.get("element.name").click();
+      cy.url().should("include", "partOfUrl");
+    });
+  });
+  context("third Cypress section, second page", function() {
+    beforeEach(function() {
+      cy.visit("https://www.secondwebsite.com");
+    });
+    it("first test", function() {
+      cy.get("element.name").click();
+      cy.url().should("include", "partOfUrl");
+    });
+    it("second test", function() {
+      cy.get("element.name").click();
+      cy.url().should("include", "partOfUrl");
+    });
+  });
+});
 ```
 
 More detail at https://docs.cypress.io/guides/overview/why-cypress.html# and https://docs.cypress.io/api/introduction/api.html#
