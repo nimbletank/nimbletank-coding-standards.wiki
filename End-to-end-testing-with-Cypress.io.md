@@ -37,9 +37,9 @@ describe('My First Test', function() {
 
 `cy.contains` will find elements based on what is visible on the page
 
-.click() will click the element found, but this will fail if there is more than one element that is found; .first(), .next(), .last() and .prev() allow for more refined element querying in this situation
+`.click()` will click the element found, but this will fail if there is more than one element that is found; `.first()`, `.next()`, `.last()` and `.prev()` allow for more refined element querying in this situation
 
-* Step 3 is making an assertion using .should()
+* Step 3 is making an assertion using `.should()`
 
 The most basic assertion is checking that the page changes to the correct url when a navigation button is clicked:
 ```js
