@@ -1,6 +1,6 @@
 # CircleCi
 
-The basic example of CircleCi config.yml inside the .circleci folder in the project directory.
+The basic example of CircleCi `config.yml` inside the `.circleci` folder in the project directory.
 
 ```
 # Javascript Node CircleCI 2.0 configuration file
@@ -24,9 +24,10 @@ jobs:
       - run:
           name: NPM Install
           command: |
+            #Scrypt to setup the project
             npm install
             npm run test
-
+            
       # Based on the branch develop deploy to the staging environment
       - deploy:
           name: Deploy to Staging Website
