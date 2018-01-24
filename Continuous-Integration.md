@@ -24,7 +24,7 @@ jobs:
       - run:
           name: NPM Install
           command: |
-            #Scrypt to setup the project
+            # Script to set up the project
             npm install
             npm run test
             
@@ -32,6 +32,7 @@ jobs:
       - deploy:
           name: Deploy to Staging Website
           command: |
+            # Script to deploy the project into staging environment using develop branch
             if [ "${CIRCLE_BRANCH}" == "develop" ]; then
               npm run build;
             else
@@ -42,6 +43,7 @@ jobs:
       - deploy:
           name: Deploy to Main Website
           command: |
+            # Script to deploy the project into live environment using master branch
             if [ "${CIRCLE_BRANCH}" == "master" ]; then
               npm run build;
             else
