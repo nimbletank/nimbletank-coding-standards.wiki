@@ -11,6 +11,8 @@ Use [Snyk](https://snyk.io) to find any security vulnerabilities for any npm pac
   * `yarn add axios` / `npm i -S axios`
 * [date-fns](https://date-fns.org/) - Modern JavaScript date utility library
   * `yarn add date-fns` / `npm i -S date-fns`
+* [object-get](https://github.com/75lb/object-get) - Access nested property values at any depth with a simple expression
+  * `yarn add object-get` / `npm i -S object-get`
 * [Jest](https://facebook.github.io/jest/) - Delightful JavaScript Testing
   * `yarn add jest` / `npm i -S jest`
   * See our wiki page on using Jest: [/nimbletank-coding-standards/wiki/Javascript-unit-testing](https://github.com/nimbletank/nimbletank-coding-standards/wiki/Javascript-unit-testing)
