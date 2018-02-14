@@ -42,3 +42,7 @@ a {
 	color: $color-primary;
 }
 ```
+
+## Resources
+* [Flexbox reference](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [CSS Grid reference](https://css-tricks.com/snippets/css/complete-guide-grid/)
