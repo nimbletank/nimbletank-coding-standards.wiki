@@ -35,3 +35,6 @@ The below diagram illustrates Nimbletank's git flow process for all projects, re
 * `hotfix/something-broke` (pulled from master, merged back into master)
 
 ![Nimbletank's Git flow diagram](https://i.imgur.com/OZx408v.png)
+
+## Resources
+* [Gitmoji](https://gitmoji.carloscuesta.me/)
