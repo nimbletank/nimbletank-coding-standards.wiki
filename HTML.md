@@ -25,3 +25,6 @@ Make use of HTML5 elements such as `<header>`, `<article>`, and `<section>` wher
   <header>Header content</header>
 </section>
 ```
+
+## Resources
+* [github.com/joshbuchea/HEAD](https://github.com/joshbuchea/HEAD) the definitive resource for everything that *could* go in the head of your document
