@@ -12,7 +12,7 @@
 * [Code formatting/linting](https://github.com/nimbletank/nimbletank-coding-standards/wiki/Code-formatting---Linting)
 * [SEO](https://github.com/nimbletank/nimbletank-coding-standards/wiki/SEO)
 * [General resources](https://github.com/nimbletank/nimbletank-coding-standards/wiki/General-resources)
-* [API development](h)
+* [API development](https://github.com/nimbletank/nimbletank-coding-standards/wiki/API-development)
 
 ## Front-end
 * [CSS](https://github.com/nimbletank/nimbletank-coding-standards/wiki/CSS)
