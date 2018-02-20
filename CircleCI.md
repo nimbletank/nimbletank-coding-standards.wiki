@@ -1,4 +1,4 @@
-# CircleCi
+# CircleCI
 
 The basic example of CircleCi `config.yml` inside the `.circleci` folder in the project directory.
 
