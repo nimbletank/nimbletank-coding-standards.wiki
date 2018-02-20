@@ -7,6 +7,9 @@ Use [Snyk](https://snyk.io) to find any security vulnerabilities for any npm pac
   * `yarn add auto-bind` / `npm i -S auto-bind`
 * [Lodash](https://lodash.com) - A modern JavaScript utility library delivering modularity, performance & extras.
   * `yarn add lodash` / `npm i -S lodash`
+* [Just](https://github.com/angus-c/just) - A library of dependency-free utilities that do just do one thing (like Lodash but smaller)
+  * Install each util independently
+  * Read the [tradeoffs document](https://github.com/angus-c/just/blob/master/TRADEOFFS.md) to see if Lodash is better 
 * [axios](https://github.com/axios/axios) - Promise based HTTP client for the browser and node.js
   * `yarn add axios` / `npm i -S axios`
 * [date-fns](https://date-fns.org/) - Modern JavaScript date utility library
