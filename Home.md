@@ -1,3 +1,4 @@
+# Nimbletank coding standards
 > Standards and guidelines for development at [Nimbletank](https://nimbletank.com)
 
 ## General
@@ -25,8 +26,9 @@
 * [Recommended JavaScript dependencies](https://github.com/nimbletank/nimbletank-coding-standards/wiki/Recommended-JavaScript-Dependencies)
 * [React](https://github.com/nimbletank/nimbletank-coding-standards/wiki/React)
 * [React components](https://github.com/nimbletank/nimbletank-coding-standards/wiki/React-Components)
+* [React Native](https://github.com/nimbletank/nimbletank-coding-standards/wiki/React-Native)
 
-### Testing
+## Testing
 * [JavaScript unit testing](https://github.com/nimbletank/nimbletank-coding-standards/wiki/Javascript-unit-testing)
 * [End-to-end testing with Cypress](https://github.com/nimbletank/nimbletank-coding-standards/wiki/End-to-end-testing-with-Cypress.io)
   
