@@ -38,7 +38,7 @@ react-native run-android
 4. `react-native link`
 5. `react-native run-ios`
 
-### Add icons in a single command line
+### Add/Update App icons on a single command line for both iOS & Android
 
 1. `npm install -g yo generator-rn-toolbox`
 2. `brew install imagemagick`
