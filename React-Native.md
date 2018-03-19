@@ -32,11 +32,12 @@ react-native run-android
 
 ### Upgrading react native
 
-1. Delete ios/ or android/
+1. Delete ios/ and android/
 2. `react-native eject`
-3. `react-native-git-upgrade`
-4. `react-native link`
-5. `react-native run-ios`
+3. `npm install -g react-native-git-upgrade` // if this package is not installed
+4. `react-native-git-upgrade`
+5. `react-native link`
+6. `react-native run-ios`
 
 ### Add/Update App icons on a single command line for both iOS & Android
 
