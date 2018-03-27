@@ -13,4 +13,12 @@ Accessibility is an extremely important part of any web project. While the SOW, 
 * [Aria landmarks example](https://w3c.github.io/aria-practices/examples/landmarks/index.html)
 * [A11y Style-guide](http://a11y-style-guide.com/style-guide/) - markup examples and best practices
 * [Inclusive Components](https://inclusive-components.design/) - A blog trying to be a pattern library. All about designing inclusive web interfaces, piece by piece.
+* [Color contrast checker](http://leaverou.github.io/contrast-ratio/)
 * [Accessible color palette builder](https://toolness.github.io/accessible-color-matrix/) - An prototype to help designers build accessible color palettes
+
+## Chrome extensions
+* [Color Contrast Analyzer](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll)
+* [NoCoffee](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl) - has options for testing color blindness and other sight-related issues
+
+## Sketch plugins
+* [Stark](http://www.getstark.co/) The color-blind simulator and contrast checker for Sketch.
