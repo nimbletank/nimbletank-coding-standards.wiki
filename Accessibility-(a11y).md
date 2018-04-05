@@ -15,6 +15,7 @@ Accessibility is an extremely important part of any web project. While the SOW, 
 * [Inclusive Components](https://inclusive-components.design/) - A blog trying to be a pattern library. All about designing inclusive web interfaces, piece by piece.
 * [Color contrast checker](http://leaverou.github.io/contrast-ratio/)
 * [Accessible color palette builder](https://toolness.github.io/accessible-color-matrix/) - An prototype to help designers build accessible color palettes
+* [Practical ARIA Examples](http://heydonworks.com/practical_aria_examples/)
 
 ## Chrome extensions
 * [Color Contrast Analyzer](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll)
